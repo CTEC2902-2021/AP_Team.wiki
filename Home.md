@@ -1,6 +1,6 @@
 # ********Welcome to the AP_Team wiki!********
 ## Team
-We are working on this project as team of 4. 
+We are working on this project as a team of 4. 
 ### System Analysts
 * Eliza 
 * Shahnaz
@@ -14,5 +14,6 @@ What's more, users will have a chance to watch a video segment of a football gam
 For this project, we will be using Visual Studio 2017 and modifying an empty MVC project. 
 For team communication we will be using WhatsApp chat and Teams.
 
-![](https://drive.google.com/file/d/1K1JoW3CdhUGWyyO45ljW2Ns9vaf7imlh/view)
 
+
+[Use Case Diagram](https://drive.google.com/file/d/1K1JoW3CdhUGWyyO45ljW2Ns9vaf7imlh/view)
