@@ -14,3 +14,5 @@ I will collaborate with another system analyst and we will be dividing the workl
 * I had created the initial MVC project with the MVC template and pushed it into the repository.
 
 * I have created the class diagram 
+
+[Class Diagram](https://demontfortuniversity-my.sharepoint.com/:w:/r/personal/p2574119_my365_dmu_ac_uk/Documents/EPL%20Class%20Diagram.docx?d=w600a9e6aac71499eb8ef1be825262e1e&csf=1&web=1&e=jzEDkS)
