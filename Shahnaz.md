@@ -15,4 +15,6 @@ I will collaborate with another system analyst and we will be dividing the workl
 
 * I have created the class diagram 
 
-[Class Diagram](https://demontfortuniversity-my.sharepoint.com/:w:/r/personal/p2574119_my365_dmu_ac_uk/Documents/EPL%20Class%20Diagram.docx?d=w600a9e6aac71499eb8ef1be825262e1e&csf=1&web=1&e=jzEDkS)
+### **Class Diagram**
+
+![Assignment2ClassDiagram](https://user-images.githubusercontent.com/77967716/117215770-9e0acc80-adf6-11eb-8399-790809576f0e.jpg)
