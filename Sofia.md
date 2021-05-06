@@ -11,9 +11,12 @@ I will collaborate with another developer and we will be dividing the workload e
 2. Edited and added information into Contact us page.
 3. Added testing for HomeController.
 4. Added testing for FileManager. (one test will always fail unless the user puts his own path of the file)
-5. Added Models and Controllers for players in teams (Liverpool, Arsenal, AstonVilla, Tottenham, Everton and West Ham United).
-6. Added links to see players tables into the Home page.
-6. Edited Global so the database creates every time a change is made.
+5. Created classes in Models folder for players in teams (Liverpool, Arsenal, AstonVilla, Tottenham, Everton and West Ham United).
+6. Added Controllers for players in teams (Liverpool, Arsenal, AstonVilla, Tottenham, Everton and West Ham United) and by using scaffolding created context files for all.
+7. Created Data Initialiser classes for playes and added 12 players into each.
+8. Added links to see players tables into the Home page.
+9. Edited Global so the database creates every time a change is made.
+10. Edited views so that the table displays in a correct layout.
 
 Please add this code into package manager console if Error with wrong path comes up.
 Microsoft.CodeDom.Providers.DotNetCompilerPlatform -r
