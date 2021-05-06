@@ -13,7 +13,7 @@ I will collaborate with another developer and we will be dividing the workload e
 4. Added testing for FileManager.
 5. Added Models and Controllers for players in teams (Liverpool, Arsenal, AstonVilla, Tottenham, Everton and West Ham United).
 6. Added links to see players tables into the Home page.
-6. Edited Global so the database creates 
+6. Edited Global so the database creates every time a change is made.
 
 Please add this code into package manager console if Error with wrong path comes up.
 Microsoft.CodeDom.Providers.DotNetCompilerPlatform -r
