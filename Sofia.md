@@ -15,4 +15,5 @@ I will collaborate with another developer and we will be dividing the workload e
 6. Added links to see players tables into the Home page.
 6. Edited Global so the database creates 
 
-_Note: The design and the information are not final._
+Please add this code into package manager console if Error with wrong path comes up.
+Microsoft.CodeDom.Providers.DotNetCompilerPlatform -r
