@@ -10,7 +10,7 @@ I will collaborate with another developer and we will be dividing the workload e
 1. Edited the controller for About page, edited and added information into About page. (added some information about Premiere league, about our page, and where to find us)
 2. Edited and added information into Contact us page.
 3. Added testing for HomeController.
-4. Added testing for FileManager.
+4. Added testing for FileManager. (one test will always fail unless the user puts his own path of the file)
 5. Added Models and Controllers for players in teams (Liverpool, Arsenal, AstonVilla, Tottenham, Everton and West Ham United).
 6. Added links to see players tables into the Home page.
 6. Edited Global so the database creates every time a change is made.
