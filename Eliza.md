@@ -19,3 +19,6 @@ I have cloned the Project to check how it works
 Pushed a branch to GitHub
 
 Alongside completed work provided by tutor for lab sessions
+
+
+### **Use Case Diagram**
