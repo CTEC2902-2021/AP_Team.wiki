@@ -15,6 +15,13 @@ I will collaborate with another system analyst and we will be dividing the workl
 
 * I have created the class diagram 
 
+* I have designed some of the user interface diagrams
+
 ### **Class Diagram**
 
 ![Assignment2ClassDiagram](https://user-images.githubusercontent.com/77967716/117215770-9e0acc80-adf6-11eb-8399-790809576f0e.jpg)
+
+### **User Interface Diagram**
+
+![Scan_20210507](https://user-images.githubusercontent.com/77967716/117437646-6d2ab480-af28-11eb-89fb-0449a6dd014a.png)
+![Scan_20210507 (2)](https://user-images.githubusercontent.com/77967716/117437659-70be3b80-af28-11eb-921a-cf04aeb3c6fc.png)
