@@ -22,3 +22,4 @@ Alongside completed work provided by tutor for lab sessions
 
 
 ### **Use Case Diagram**
+![UseCaseDiagram](https://user-images.githubusercontent.com/77975838/117382161-c5849680-aed5-11eb-911d-0c657a084930.jpeg)
